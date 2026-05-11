@@ -1,0 +1,40 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Raw data files (PDF source documents)
+data/raw/
+
+# Generated output files (TXT, JSON, CSV, logs)
+output/
+
+# KNIME workflow files
+KNIME/
+work/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Misc files
+*.doc
+*.docx
+doc/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
